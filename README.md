@@ -36,7 +36,7 @@ agreement before ruling. Clear published fact-check rulings outrank everything.
 ## Plans
 
 - **Free** — 100 checks/month
-- **Pro** — $29/month, ~3,000 checks included, then 3¢ per check
+- **Pro** — $29/month, ~3,000 checks included
 
 Get a key instantly at https://proofmart.fly.dev — no sales call, no human in the loop.
 
